@@ -38,7 +38,7 @@
   ## System Requirements                                                                                
                                                                                                         
   - macOS 14.0 (Sonoma) or later                                
-  - Apple Silicon or Intel Mac                 
+  - Apple Silicon Mac                 
                                                                                                         
   ## Installation
                                                                                                         
@@ -48,7 +48,7 @@
                                                
   When reporting a bug, please include:
 
-  1. **macOS version** and **chip type** (Apple Silicon / Intel)                                        
+  1. **macOS version**                                        
   2. **Blaze version** (found in the app menu bar under Blaze > About)
   3. **Steps to reproduce** the issue                                                                   
   4. **Expected vs actual behavior**                            
