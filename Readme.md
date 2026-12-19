@@ -54,12 +54,16 @@ Blaze Pro adds the tools for working with live sites.
 
 One Blaze Pro license covers every platform Blaze runs on. See [pricing](https://blazewp.app/pricing).
 
+## Blaze for Windows
+
+We're building Blaze for Windows as a fully native app, not a port, with the same focus on speed. One Blaze Pro license will cover both Mac and Windows, so you'll never pay twice. [Join the Windows waitlist](https://blazewp.app/windows) to hear first when it's ready.
+
 ## System requirements
 
 - macOS 14 (Sonoma) or later
 - Apple Silicon Mac
 
-Not on a Mac? Blaze for Windows is on the way. [Get notified](https://blazewp.app/windows).
+Not on a Mac? See [Blaze for Windows](#blaze-for-windows).
 
 ## Install
 
