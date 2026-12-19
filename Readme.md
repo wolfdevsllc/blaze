@@ -6,15 +6,18 @@ Blaze is a native Mac app for local WordPress development. It runs its own Nginx
 
 [Download for Mac](https://github.com/wolfdevsllc/blaze/releases/latest/download/Blaze.pkg) · [Website](https://blazewp.app) · [Docs](https://docs.blazewp.app) · [Changelog](https://blazewp.app/changelog) · [Report a bug](../../issues/new)
 
-![Blaze app window with a list of local and live sites, and the Create New Site and Import Sites buttons](.github/assets/blaze-app.png)
+![Blaze Home with the server status, running sites and a list of what needs your attention](.github/assets/blaze-app.png)
 
-## What's new in 0.8.0
+## What's new in 0.9.0
 
-- **Import Sites (free):** move your sites in from Local, MAMP PRO, MAMP, XAMPP, Herd or Valet, or from a backup file (All-in-One WP Migration, UpdraftPlus, Duplicator, WP Engine and other hosts), database included. File → Import Sites.
-- **Deploy to a live site (Pro):** take a site you built on your Mac live on any host. Blaze pushes the files and database to a fresh WordPress install and changes the URLs for you.
-- **Sign in with Blaze:** activate Blaze Pro by signing in on blazewp.app. No license key to copy.
-- **Faster pulls:** pulling a live site is much faster, and you can stop a pull partway.
-- **Blaze Companion 0.8.0:** the WordPress plugin has a new look, one-click activation with your Blaze account, and one button that copies the connection details for the app.
+- **A new look:** Blaze is organised by what you do. Home shows your server, running sites and what needs your attention, and every site has one page with everything for it.
+- **Security (free on your Mac):** check every site for known plugin, theme and core vulnerabilities, changed WordPress files and common malware signs, then fix them with a backup made first.
+- **Updates for all sites:** one page lists plugin, theme and core updates across your sites, so you can update a plugin everywhere at once.
+- **Inbox:** every email your local sites send lands in Blaze, right in the app.
+- **⌘K command palette:** jump to any site, page or setting, and run WP-CLI from the keyboard.
+- **Light, Dark and six accent colours.**
+- **Sync over SSH (Pro):** pull and push live sites over SSH, with no plugin needed, and undo the last push.
+- **Blaze Companion 0.9.0.**
 
 See the [changelog](https://blazewp.app/changelog) for every release.
 
@@ -27,8 +30,11 @@ See the [changelog](https://blazewp.app/changelog) for every release.
 - **One-click admin login** to any site's dashboard
 - **WP-CLI** with an interactive terminal, using each site's PHP version
 - **Templates and site cloning** to start new sites from a setup you like
-- **Backups** with restore, scheduled daily or weekly
-- **Email testing** that catches every outgoing email
+- **Security checks** for known vulnerabilities, changed core and plugin files, and malware signs
+- **Updates page** for plugins, themes and WordPress core across every site
+- **Backups** with restore, scheduled daily or weekly, for one site or all of them
+- **Inbox** that catches every email your sites send
+- **⌘K command palette** to find anything and run WP-CLI from the keyboard
 - **phpMyAdmin** for your databases
 - **Open in your editor or terminal**: VS Code, Cursor, PhpStorm, Sublime Text and more
 - **`blaze` command line tool** to start and stop sites, run WP-CLI and read logs from your terminal
@@ -39,9 +45,10 @@ See the [changelog](https://blazewp.app/changelog) for every release.
 
 Blaze Pro adds the tools for working with live sites.
 
-- **Blaze Sync:** pull a live site's files and database to your Mac, push selected changes back, or deploy a local site to a new host. Works through the [Blaze Companion](https://docs.blazewp.app/blaze-pro/blaze-sync/) WordPress plugin.
+- **Blaze Sync:** pull a live site's files and database to your Mac, push selected changes back, or deploy a local site to a new host. Works through the [Blaze Companion](https://docs.blazewp.app/blaze-pro/blaze-sync/) WordPress plugin, or over SSH with no plugin at all.
 - **Blaze Tunnel:** share a local site with a public HTTPS link for client reviews or testing on another device
 - **Remote Updates:** see which plugins, themes and WordPress versions need updating on your live sites, and update them one by one or all at once
+- **Remote site security:** check your live sites for known vulnerabilities without pulling them, and update what's affected
 - **Site Audit:** Google Lighthouse scores for your local sites, with a short list of what to fix first
 - **Priority support**
 
